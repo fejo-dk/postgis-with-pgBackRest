@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 # check=error=true
 
-FROM ghcr.io/baosystems/postgis:18-3.7
+FROM ghcr.io/baosystems/postgis:19-3.7
 
 RUN apt-get update -qq && \
   apt-get install --no-install-recommends -y curl gpgv lsb-release && \
